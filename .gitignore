@@ -1,0 +1,11 @@
+# Local environment configuration and secrets
+.env
+.env.*
+!.env.example
+wp-config.php
+
+# Local development artifacts
+.phpunit.cache/
+vendor/
+node_modules/
+.vscode/settings.json
